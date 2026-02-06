@@ -20,6 +20,8 @@ test.describe('User login to Demobank', () => {
     await expect(page.getByTestId('error-login-id')).toHaveText('identyfikator ma min. 8 znaków')
   })
   test('Unsuccessful login with short password', async ({ page }) => {
+
+    //makapaka
     await page.goto('https://demo-bank.vercel.app/index.html');
     await page.locator('div').nth(5).click();
     await page.getByTestId('login-input').fill('tester');
